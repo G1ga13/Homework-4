@@ -1,0 +1,37 @@
+* {
+    margin: 0px;
+    box-sizing:border-box;
+}
+
+table, th, tr, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+    width: 400px;
+    height: 80px;
+    text-align: center;
+}
+
+.backfromvideo {
+    color: green;
+    border: solid green;
+    border-radius: 100px;
+}
+
+.backfromtable {
+    color: green;
+    border: solid green;
+    border-radius: 100px;
+}
+
+.opentable {
+    color: green;
+}
+
+h1 {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+    border-style:groove;
+    border-width: 75px;
+    background-color: greenyellow;
+    border-color: green;
+}
